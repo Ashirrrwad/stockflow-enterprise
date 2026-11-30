@@ -1,9 +1,20 @@
+# Dependencies
 node_modules/
+
+# Build output
 build/
 dist/
+server/dist/
 coverage/
-.DS_Store
-*.log
+server/coverage/
+
+# Generated Prisma Client
+server/generated/
+
+# Environment variables
 .env*
 !.env.example
-.aistudio/
+
+# OS and logs
+.DS_Store
+*.log
